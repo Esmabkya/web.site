@@ -1,0 +1,85 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+
+body {
+    font-family: Arial;
+    background-color: #fff; /* Arka planı beyaz yap */
+    color: #333;
+    min-height: 100vh;
+}
+
+
+.site-header {
+    background: #222;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar a {
+    color: #fff;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+
+.hero {
+    background: url("arka-plan.jpg") no-repeat center center;
+    background-size: cover; /* Görseli yatayda tam oturtur */
+    height: 50vh; /* Görsel ekranın yarısını kaplar */
+    width: 100%; /* Tam genişlik */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0;
+    color: #222;
+    text-align: center;
+}
+
+
+
+.urun-grid {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.urun-kutu {
+    background: rgba(255,255,255,0.9);
+    padding: 10px;
+    flex: 1 1 calc(33% - 10px);
+    text-align: center;
+    border-radius: 5px;
+}
+
+.urun-kutu img {
+    width: 100%;
+    height: auto;
+}
+
+.mini-oyun {
+    background: rgba(255,255,255,0.9);
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.site-footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+@media(max-width: 768px) {
+    .urun-kutu { flex: 1 1 100%; }
+}
